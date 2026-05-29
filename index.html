@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Agricultura Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌱 EcoAgro</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Pilares</a></li>
+                <li><a href="#calculadora">Simulador</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Cultivando o Futuro com Sustentabilidade</h1>
+            <p>Práticas agrícolas que protegem o meio ambiente, alimentam o mundo e preservam os recursos para as próximas gerações.</p>
+            <a href="#pilares" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="pilares" class="features">
+        <h2>Nossos Pilares</h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>💧 Gestão de Água</h3>
+                <p>Uso de irrigação gota a gota e captação de água da chuva para reduzir o desperdício nos cultivos.</p>
+            </div>
+            <div class="card">
+                <h3>🪱 Solo Vivo</h3>
+                <p>Rotação de culturas e adubação orgânica para manter a terra fértil sem o uso de químicos agressivos.</p>
+            </div>
+            <div class="card">
+                <h3>🐝 Biodiversidade</h3>
+                <p>Preservação de áreas verdes nativas e proteção de polinizadores essenciais como as abelhas.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculadora" class="interactive">
+        <div class="interactive-box">
+            <h2>Simulador de Economia de Água</h2>
+            <p>Descubra quantos litros de água você pode economizar por mês adotando a irrigação por gotejamento em sua horta ou plantação!</p>
+            
+            <div class="form-group">
+                <label for="area">Tamanho da área cultivada (em metros quadrados):</label>
+                <input type="number" id="area" placeholder="Ex: 50" min="1">
+            </div>
+            
+            <button id="btn-calcular">Calcular Economia</button>
+            
+            <div id="resultado" class="hidden">
+                <p>Sua economia estimada é de: <strong id="litros-economizados">0</strong> litros de água por mês! 🌍</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 EcoAgro. Desenvolvido para um futuro mais verde.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
